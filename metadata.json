@@ -1,0 +1,6 @@
+{
+  "name": "Sinclair Kamera Portfolio",
+  "description": "High-performance digital solutions and professional web design agency portfolio for Sinclair Kamera, targeting local businesses, construction, churches, and services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

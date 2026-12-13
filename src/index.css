@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-slate-950: #0B0F19; /* Custom Sleek Midnight background */
+  --color-slate-900: #101726; /* Deep Card Background */
+  --color-slate-800: #161F30; /* Medium Deep Slate card surface */
+  --color-slate-700: #1E293B; /* Light Surface border */
+  --color-cyan-400: #00D2FF;  /* Electric Cyan Accent */
+  --color-cyan-500: #00A3C4;  /* Darker Electric Cyan Accent */
+  
+  --animate-pulse-glow: pulseGlow 3s ease-in-out infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-fade-in-up: fadeInUp 0.5s ease-out forwards;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 210, 255, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(0, 210, 255, 0.4);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #161F30;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00D2FF;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0B0F19;
+  color: #F8FAFC;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0B0F19;
+  background-image: radial-gradient(rgba(0, 210, 255, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
